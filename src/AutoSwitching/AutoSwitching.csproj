@@ -7,7 +7,6 @@
       目标框架选择 .NET Framework 4.8 而不是 .NET 8，是为了「零依赖 + 极小体积」：
       Windows 10 1903 及以上、Windows 11 都自带 .NET Framework 4.8 运行时，
       用户拿到单个 exe 双击即可运行，无需安装任何运行时。
-      产物约 50 KB，常驻内存约 12 MB。
     -->
     <TargetFramework>net48</TargetFramework>
     <UseWindowsForms>true</UseWindowsForms>
@@ -26,11 +25,12 @@
     <Product>自动输入法切换</Product>
     <AssemblyTitle>自动输入法切换</AssemblyTitle>
     <Description>按前台窗口所属程序自动切换输入法中/英状态</Description>
-    <Version>2.0.0</Version>
+    <Version>2.0.1</Version>
     <Company>AutoSwitching</Company>
 
     <!-- 高 DPI 由 app.manifest 声明，net48 没有 ApplicationHighDpiMode 属性 -->
     <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>../../assets/icons/AutoSwitching.ico</ApplicationIcon>
 
     <!-- 不生成调试符号与 XML 文档，减小发布体积 -->
     <DebugType>none</DebugType>
@@ -50,6 +50,8 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <EmbeddedResource Include="../../assets/icons/AutoSwitching.ico" LogicalName="AutoSwitching.WindowIcon.ico" />
+    <EmbeddedResource Include="../../assets/icons/AutoSwitching-tray.ico" LogicalName="AutoSwitching.TrayIcon.ico" />
     <!--
       本机没有安装 .NET Framework 4.8 目标包（Targeting Pack），
       用这个 NuGet 包提供引用程序集：仅编译期需要，运行时不需要。

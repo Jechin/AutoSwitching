@@ -40,6 +40,7 @@ public sealed class SettingsForm : Form
     private void BuildUi()
     {
         Text = "自动输入法切换 — 设置";
+        Icon = AppIcon.Window;
         StartPosition = FormStartPosition.CenterScreen;
         FormBorderStyle = FormBorderStyle.FixedSingle;
         MaximizeBox = false;

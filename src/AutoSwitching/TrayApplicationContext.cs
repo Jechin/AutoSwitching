@@ -53,7 +53,7 @@ internal sealed class TrayApplicationContext : ApplicationContext
 
         _notifyIcon = new NotifyIcon
         {
-            Icon = AppIcon.Create(),
+            Icon = AppIcon.Tray,
             Text = "自动输入法切换",
             Visible = true,
             ContextMenuStrip = menu,

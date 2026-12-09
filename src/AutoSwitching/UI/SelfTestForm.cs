@@ -14,6 +14,7 @@ internal sealed class SelfTestForm : Form
     public SelfTestForm()
     {
         Text = "自动输入法切换 — 自检";
+        Icon = AppIcon.Window;
         StartPosition = FormStartPosition.CenterScreen;
         ClientSize = new Size(620, 420);
         Font = new Font("Microsoft YaHei UI", 9f);

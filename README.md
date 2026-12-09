@@ -51,7 +51,7 @@
 
 ## 使用
 
-1. 运行 `AutoSwitching.exe`，托盘出现蓝色「中」图标
+1. 运行 `AutoSwitching.exe`，托盘出现双向箭头图标
 2. 双击图标打开设置
 3. 在「程序规则」里添加程序名和对应输入法，点「保存」
 4. 之后切换窗口就会自动切换输入法
@@ -128,7 +128,7 @@ Windows 10/11 不会把真正的输入焦点交给该窗口（`GetGUIThreadInfo`
 
 请手动验证：
 
-1. 运行 `AutoSwitching.exe`，托盘出现蓝色「中」图标
+1. 运行 `AutoSwitching.exe`，托盘出现双向箭头图标
 2. 双击图标打开设置，添加规则：`notepad.exe` → 英文，保存
 3. 打开记事本，点进输入框，确认输入法变为英文
 4. 切回其他窗口再切回记事本，确认仍为英文
@@ -205,7 +205,7 @@ $env:AUTOSWITCHING_DEBUG = "1"
 │       ├── GlobalUsings.cs      # 补上 net48 缺失的 WinForms 隐式 using
 │       ├── Program.cs           # 入口、单实例、命令行参数
 │       ├── TrayApplicationContext.cs
-│       ├── AppIcon.cs           # 运行时绘制托盘图标
+│       ├── AppIcon.cs           # 加载内嵌托盘图标
 │       ├── Core/
 │       │   ├── AppConfig.cs     # 配置模型与读写
 │       │   ├── Json.cs          # 极简 JSON 读写（替代 System.Text.Json）
